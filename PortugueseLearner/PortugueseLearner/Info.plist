@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 其他已有的键值对 -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>App需要访问麦克风来进行口语练习和发音评分</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>App需要使用语音识别来评估您的发音准确性</string>
+    <!-- 其他已有的键值对 -->
+</dict>
+</plist>
